@@ -1,0 +1,15 @@
+{
+  "id": "061-rotate-list",
+  "title": "Rotate List",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-11-29",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/rotate-list/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-11-29",
+  "rust_signature": "pub fn rotate_right(head: Option<Box<ListNode>>, k: i32) -> Option<Box<ListNode>>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/061-rotate-list.json"
+  }
+}

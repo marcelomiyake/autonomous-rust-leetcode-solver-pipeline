@@ -179,3 +179,6 @@ pub mod _059_spiral_matrix_ii;
 
 #[path = "060_permutation_sequence.rs"]
 pub mod _060_permutation_sequence;
+
+#[path = "061_rotate_list.rs"]
+pub mod _061_rotate_list;
