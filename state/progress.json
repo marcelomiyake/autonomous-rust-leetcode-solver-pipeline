@@ -299,7 +299,12 @@
       "id": "060-permutation-sequence",
       "published_at": "2026-11-28T04:23:11Z",
       "commit": "3770ccd42cf68ba1cfaab997f7272c0688c237f5"
+    },
+    {
+      "id": "061-rotate-list",
+      "published_at": "2026-11-29T04:24:09Z",
+      "commit": "2952c4f7a35dfcc9662b5435240cfa94a2774e70"
     }
   ],
-  "updated_at": "2026-11-28T04:23:11Z"
+  "updated_at": "2026-11-29T04:24:09Z"
 }
