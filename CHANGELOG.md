@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.21.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.20.0...v1.21.0) (2026-11-30)
+
+
+### Features
+
+* add LeetCode 061-rotate-list solution ([2952c4f](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/2952c4f7a35dfcc9662b5435240cfa94a2774e70))
+* add LeetCode 062-unique-paths solution ([5aef732](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/5aef73252c296e005929d156c03987510c2d6c77))
+
 ## [1.20.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.19.0...v1.20.0) (2026-11-28)
 
 
