@@ -182,3 +182,6 @@ pub mod _060_permutation_sequence;
 
 #[path = "061_rotate_list.rs"]
 pub mod _061_rotate_list;
+
+#[path = "062_unique_paths.rs"]
+pub mod _062_unique_paths;

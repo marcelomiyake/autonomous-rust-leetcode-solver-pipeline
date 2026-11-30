@@ -1,0 +1,15 @@
+{
+  "id": "062-unique-paths",
+  "title": "Unique Paths",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-11-30",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/unique-paths/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-11-30",
+  "rust_signature": "pub fn unique_paths(m: i32, n: i32) -> i32",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/062-unique-paths.json"
+  }
+}
