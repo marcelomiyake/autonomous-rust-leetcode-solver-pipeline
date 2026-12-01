@@ -1,0 +1,15 @@
+{
+  "id": "063-unique-paths-ii",
+  "title": "Unique Paths II",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-01",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/unique-paths-ii/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-01",
+  "rust_signature": "pub fn unique_paths_with_obstacles(obstacle_grid: Vec<Vec<i32>>) -> i32",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/063-unique-paths-ii.json"
+  }
+}

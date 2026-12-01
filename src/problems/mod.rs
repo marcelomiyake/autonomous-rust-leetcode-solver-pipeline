@@ -185,3 +185,6 @@ pub mod _061_rotate_list;
 
 #[path = "062_unique_paths.rs"]
 pub mod _062_unique_paths;
+
+#[path = "063_unique_paths_ii.rs"]
+pub mod _063_unique_paths_ii;
