@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.22.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.21.0...v1.22.0) (2026-12-01)
+
+
+### Features
+
+* add LeetCode 063-unique-paths-ii solution ([10b06e8](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/10b06e81db8845fb179deb42831c7ef1af9e4d9e))
+
 ## [1.21.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.20.0...v1.21.0) (2026-11-30)
 
 
