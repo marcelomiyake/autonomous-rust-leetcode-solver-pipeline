@@ -188,3 +188,6 @@ pub mod _062_unique_paths;
 
 #[path = "063_unique_paths_ii.rs"]
 pub mod _063_unique_paths_ii;
+
+#[path = "064_minimum_path_sum.rs"]
+pub mod _064_minimum_path_sum;

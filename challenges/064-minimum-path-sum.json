@@ -1,0 +1,15 @@
+{
+  "id": "064-minimum-path-sum",
+  "title": "Minimum Path Sum",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-02",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/minimum-path-sum/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-02",
+  "rust_signature": "pub fn min_path_sum(grid: Vec<Vec<i32>>) -> i32",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/064-minimum-path-sum.json"
+  }
+}
