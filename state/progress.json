@@ -314,7 +314,12 @@
       "id": "063-unique-paths-ii",
       "published_at": "2026-12-01T04:33:38Z",
       "commit": "10b06e81db8845fb179deb42831c7ef1af9e4d9e"
+    },
+    {
+      "id": "064-minimum-path-sum",
+      "published_at": "2026-12-02T04:21:22Z",
+      "commit": "a7401d4388d9d72be2f5501fcc84d4ff79c0fd1f"
     }
   ],
-  "updated_at": "2026-12-01T04:33:38Z"
+  "updated_at": "2026-12-02T04:21:22Z"
 }
