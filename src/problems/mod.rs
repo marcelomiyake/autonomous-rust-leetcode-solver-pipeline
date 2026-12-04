@@ -191,3 +191,6 @@ pub mod _063_unique_paths_ii;
 
 #[path = "064_minimum_path_sum.rs"]
 pub mod _064_minimum_path_sum;
+
+#[path = "065_valid_number.rs"]
+pub mod _065_valid_number;

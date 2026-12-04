@@ -1,0 +1,15 @@
+{
+  "id": "065-valid-number",
+  "title": "Valid Number",
+  "leetcode_difficulty": "hard",
+  "challenge_date": "2026-12-04",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/valid-number/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-04",
+  "rust_signature": "pub fn is_number(s: String) -> bool",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/065-valid-number.json"
+  }
+}
