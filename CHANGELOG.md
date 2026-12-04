@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.23.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.22.0...v1.23.0) (2026-12-04)
+
+
+### Features
+
+* add LeetCode 064-minimum-path-sum solution ([a7401d4](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/a7401d4388d9d72be2f5501fcc84d4ff79c0fd1f))
+* add LeetCode 065-valid-number solution ([67a37c3](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/67a37c31d19ab1e25fe08855cd9718f6b8fecff6))
+
 ## [1.22.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.21.0...v1.22.0) (2026-12-01)
 
 
