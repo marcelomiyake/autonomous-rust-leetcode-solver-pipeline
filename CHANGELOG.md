@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.24.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.23.0...v1.24.0) (2026-12-05)
+
+
+### Features
+
+* add LeetCode 066-plus-one solution ([13f6cb5](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/13f6cb506ef7b6ad392653d502514e94691abc5d))
+
 ## [1.23.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.22.0...v1.23.0) (2026-12-04)
 
 
