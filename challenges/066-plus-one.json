@@ -1,0 +1,15 @@
+{
+  "id": "066-plus-one",
+  "title": "Plus One",
+  "leetcode_difficulty": "easy",
+  "challenge_date": "2026-12-05",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/plus-one/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-05",
+  "rust_signature": "pub fn plus_one(digits: Vec<i32>) -> Vec<i32>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/066-plus-one.json"
+  }
+}

@@ -194,3 +194,6 @@ pub mod _064_minimum_path_sum;
 
 #[path = "065_valid_number.rs"]
 pub mod _065_valid_number;
+
+#[path = "066_plus_one.rs"]
+pub mod _066_plus_one;
