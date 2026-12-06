@@ -197,3 +197,6 @@ pub mod _065_valid_number;
 
 #[path = "066_plus_one.rs"]
 pub mod _066_plus_one;
+
+#[path = "067_add_binary.rs"]
+pub mod _067_add_binary;
