@@ -1,0 +1,15 @@
+{
+  "id": "068-text-justification",
+  "title": "Text Justification",
+  "leetcode_difficulty": "hard",
+  "challenge_date": "2026-12-07",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/text-justification/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-07",
+  "rust_signature": "pub fn full_justify(words: Vec<String>, max_width: i32) -> Vec<String>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/068-text-justification.json"
+  }
+}

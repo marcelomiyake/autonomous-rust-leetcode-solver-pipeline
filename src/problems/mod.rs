@@ -200,3 +200,6 @@ pub mod _066_plus_one;
 
 #[path = "067_add_binary.rs"]
 pub mod _067_add_binary;
+
+#[path = "068_text_justification.rs"]
+pub mod _068_text_justification;
