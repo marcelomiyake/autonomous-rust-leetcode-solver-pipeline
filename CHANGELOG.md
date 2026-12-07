@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.25.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.24.0...v1.25.0) (2026-12-07)
+
+
+### Features
+
+* add LeetCode 067-add-binary solution ([bcf6702](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/bcf6702c1ab6aacc221daae05cf2fad9355f2ff5))
+* add LeetCode 068-text-justification solution ([baad5bc](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/baad5bc6ba24c68adc0ffeb83e9f7bf5a1729a32))
+
 ## [1.24.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.23.0...v1.24.0) (2026-12-05)
 
 
