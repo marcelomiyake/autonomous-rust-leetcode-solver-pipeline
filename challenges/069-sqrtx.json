@@ -1,0 +1,15 @@
+{
+  "id": "069-sqrtx",
+  "title": "Sqrt(x)",
+  "leetcode_difficulty": "easy",
+  "challenge_date": "2026-12-08",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/sqrtx/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-08",
+  "rust_signature": "pub fn my_sqrt(x: i32) -> i32",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/069-sqrtx.json"
+  }
+}

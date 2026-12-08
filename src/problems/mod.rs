@@ -203,3 +203,6 @@ pub mod _067_add_binary;
 
 #[path = "068_text_justification.rs"]
 pub mod _068_text_justification;
+
+#[path = "069_sqrtx.rs"]
+pub mod _069_sqrtx;
