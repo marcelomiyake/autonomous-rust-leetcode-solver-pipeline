@@ -206,3 +206,6 @@ pub mod _068_text_justification;
 
 #[path = "069_sqrtx.rs"]
 pub mod _069_sqrtx;
+
+#[path = "070_climbing_stairs.rs"]
+pub mod _070_climbing_stairs;

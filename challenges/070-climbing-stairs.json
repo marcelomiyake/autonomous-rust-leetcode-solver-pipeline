@@ -1,0 +1,15 @@
+{
+  "id": "070-climbing-stairs",
+  "title": "Climbing Stairs",
+  "leetcode_difficulty": "easy",
+  "challenge_date": "2026-12-09",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/climbing-stairs/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-09",
+  "rust_signature": "pub fn climb_stairs(n: i32) -> i32",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/070-climbing-stairs.json"
+  }
+}
