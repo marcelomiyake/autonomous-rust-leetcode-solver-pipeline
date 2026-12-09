@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.26.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.25.0...v1.26.0) (2026-12-09)
+
+
+### Features
+
+* add LeetCode 069-sqrtx solution ([9092156](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/90921560bad5234d2e0210ed5ec64307b07ef8c3))
+* add LeetCode 070-climbing-stairs solution ([9571911](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/957191178455d6f1cbf94d322462e31db9f8c74e))
+
 ## [1.25.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.24.0...v1.25.0) (2026-12-07)
 
 
