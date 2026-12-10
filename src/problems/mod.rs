@@ -209,3 +209,6 @@ pub mod _069_sqrtx;
 
 #[path = "070_climbing_stairs.rs"]
 pub mod _070_climbing_stairs;
+
+#[path = "071_simplify_path.rs"]
+pub mod _071_simplify_path;
