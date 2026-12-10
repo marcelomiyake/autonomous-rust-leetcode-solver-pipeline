@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.27.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.26.0...v1.27.0) (2026-12-10)
+
+
+### Features
+
+* add LeetCode 071-simplify-path solution ([994db64](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/994db64c60b8be46ff83d4dddef218e8f7e86bb4))
+
 ## [1.26.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.25.0...v1.26.0) (2026-12-09)
 
 
