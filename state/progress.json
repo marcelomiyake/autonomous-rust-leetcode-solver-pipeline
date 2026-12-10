@@ -349,7 +349,12 @@
       "id": "070-climbing-stairs",
       "published_at": "2026-12-09T04:20:13Z",
       "commit": "957191178455d6f1cbf94d322462e31db9f8c74e"
+    },
+    {
+      "id": "071-simplify-path",
+      "published_at": "2026-12-10T04:22:06Z",
+      "commit": "994db64c60b8be46ff83d4dddef218e8f7e86bb4"
     }
   ],
-  "updated_at": "2026-12-09T04:20:13Z"
+  "updated_at": "2026-12-10T04:22:06Z"
 }
