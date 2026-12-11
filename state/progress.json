@@ -354,7 +354,12 @@
       "id": "071-simplify-path",
       "published_at": "2026-12-10T04:22:06Z",
       "commit": "994db64c60b8be46ff83d4dddef218e8f7e86bb4"
+    },
+    {
+      "id": "072-edit-distance",
+      "published_at": "2026-12-11T04:21:35Z",
+      "commit": "57abd30f0e573f8bd1a9f7a9ca31544543199c1d"
     }
   ],
-  "updated_at": "2026-12-10T04:22:06Z"
+  "updated_at": "2026-12-11T04:21:35Z"
 }
