@@ -212,3 +212,6 @@ pub mod _070_climbing_stairs;
 
 #[path = "071_simplify_path.rs"]
 pub mod _071_simplify_path;
+
+#[path = "072_edit_distance.rs"]
+pub mod _072_edit_distance;
