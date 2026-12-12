@@ -215,3 +215,6 @@ pub mod _071_simplify_path;
 
 #[path = "072_edit_distance.rs"]
 pub mod _072_edit_distance;
+
+#[path = "073_set_matrix_zeroes.rs"]
+pub mod _073_set_matrix_zeroes;
