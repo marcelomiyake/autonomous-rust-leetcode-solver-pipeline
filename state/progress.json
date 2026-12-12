@@ -359,7 +359,12 @@
       "id": "072-edit-distance",
       "published_at": "2026-12-11T04:21:35Z",
       "commit": "57abd30f0e573f8bd1a9f7a9ca31544543199c1d"
+    },
+    {
+      "id": "073-set-matrix-zeroes",
+      "published_at": "2026-12-12T04:20:11Z",
+      "commit": "70d962dfcf2a6a49c9d859a43b0bbf87ac7aef7d"
     }
   ],
-  "updated_at": "2026-12-11T04:21:35Z"
+  "updated_at": "2026-12-12T04:20:11Z"
 }
