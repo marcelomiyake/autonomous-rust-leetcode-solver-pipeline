@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.28.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.27.0...v1.28.0) (2026-12-12)
+
+
+### Features
+
+* add LeetCode 072-edit-distance solution ([57abd30](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/57abd30f0e573f8bd1a9f7a9ca31544543199c1d))
+* add LeetCode 073-set-matrix-zeroes solution ([70d962d](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/70d962dfcf2a6a49c9d859a43b0bbf87ac7aef7d))
+
 ## [1.27.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.26.0...v1.27.0) (2026-12-10)
 
 
