@@ -218,3 +218,6 @@ pub mod _072_edit_distance;
 
 #[path = "073_set_matrix_zeroes.rs"]
 pub mod _073_set_matrix_zeroes;
+
+#[path = "074_search_a_2d_matrix.rs"]
+pub mod _074_search_a_2d_matrix;

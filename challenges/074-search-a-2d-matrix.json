@@ -1,0 +1,15 @@
+{
+  "id": "074-search-a-2d-matrix",
+  "title": "Search a 2D Matrix",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-13",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/search-a-2d-matrix/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-13",
+  "rust_signature": "pub fn search_matrix(matrix: Vec<Vec<i32>>, target: i32) -> bool",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/074-search-a-2d-matrix.json"
+  }
+}
