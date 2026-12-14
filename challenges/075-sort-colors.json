@@ -1,0 +1,15 @@
+{
+  "id": "075-sort-colors",
+  "title": "Sort Colors",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-14",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/sort-colors/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-14",
+  "rust_signature": "pub fn sort_colors(nums: &mut Vec<i32>)",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/075-sort-colors.json"
+  }
+}

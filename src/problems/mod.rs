@@ -221,3 +221,6 @@ pub mod _073_set_matrix_zeroes;
 
 #[path = "074_search_a_2d_matrix.rs"]
 pub mod _074_search_a_2d_matrix;
+
+#[path = "075_sort_colors.rs"]
+pub mod _075_sort_colors;
