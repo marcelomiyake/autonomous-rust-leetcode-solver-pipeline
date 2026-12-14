@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.29.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.28.0...v1.29.0) (2026-12-14)
+
+
+### Features
+
+* add LeetCode 074-search-a-2d-matrix solution ([90cf117](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/90cf117e158fd32f711934ff8eb9a1d2ae33e7a7))
+* add LeetCode 075-sort-colors solution ([9beed21](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/9beed21a7e744ae11aa4f59859f09dee07887202))
+
 ## [1.28.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.27.0...v1.28.0) (2026-12-12)
 
 
