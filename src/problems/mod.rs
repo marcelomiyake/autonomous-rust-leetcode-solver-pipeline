@@ -224,3 +224,6 @@ pub mod _074_search_a_2d_matrix;
 
 #[path = "075_sort_colors.rs"]
 pub mod _075_sort_colors;
+
+#[path = "076_minimum_window_substring.rs"]
+pub mod _076_minimum_window_substring;

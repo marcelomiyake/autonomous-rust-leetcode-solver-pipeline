@@ -1,0 +1,15 @@
+{
+  "id": "076-minimum-window-substring",
+  "title": "Minimum Window Substring",
+  "leetcode_difficulty": "hard",
+  "challenge_date": "2026-12-15",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/minimum-window-substring/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-15",
+  "rust_signature": "pub fn min_window(s: String, t: String) -> String",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/076-minimum-window-substring.json"
+  }
+}
