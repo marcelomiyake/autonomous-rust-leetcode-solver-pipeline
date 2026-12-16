@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.30.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.29.0...v1.30.0) (2026-12-16)
+
+
+### Features
+
+* add LeetCode 076-minimum-window-substring solution ([9c759ed](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/9c759edeec20c63e8f4114e7c7de123b72b86623))
+* add LeetCode 077-combinations solution ([9a93b60](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/9a93b60a5d3e1dcfaffb994aaf0e3704456e0a84))
+
 ## [1.29.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.28.0...v1.29.0) (2026-12-14)
 
 
