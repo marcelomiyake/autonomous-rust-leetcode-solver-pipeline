@@ -227,3 +227,6 @@ pub mod _075_sort_colors;
 
 #[path = "076_minimum_window_substring.rs"]
 pub mod _076_minimum_window_substring;
+
+#[path = "077_combinations.rs"]
+pub mod _077_combinations;

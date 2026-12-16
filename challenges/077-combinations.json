@@ -1,0 +1,15 @@
+{
+  "id": "077-combinations",
+  "title": "Combinations",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-16",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/combinations/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-16",
+  "rust_signature": "pub fn combine(n: i32, k: i32) -> Vec<Vec<i32>>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/077-combinations.json"
+  }
+}
