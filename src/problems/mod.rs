@@ -230,3 +230,6 @@ pub mod _076_minimum_window_substring;
 
 #[path = "077_combinations.rs"]
 pub mod _077_combinations;
+
+#[path = "078_subsets.rs"]
+pub mod _078_subsets;
