@@ -384,7 +384,12 @@
       "id": "077-combinations",
       "published_at": "2026-12-16T04:23:09Z",
       "commit": "9a93b60a5d3e1dcfaffb994aaf0e3704456e0a84"
+    },
+    {
+      "id": "078-subsets",
+      "published_at": "2026-12-17T04:20:16Z",
+      "commit": "8e618edd720e14a3ff6fb28ed1b8a1e5754e0820"
     }
   ],
-  "updated_at": "2026-12-16T04:23:09Z"
+  "updated_at": "2026-12-17T04:20:16Z"
 }
