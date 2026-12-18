@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.31.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.30.0...v1.31.0) (2026-12-18)
+
+
+### Features
+
+* add LeetCode 078-subsets solution ([8e618ed](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/8e618edd720e14a3ff6fb28ed1b8a1e5754e0820))
+* add LeetCode 079-word-search solution ([4bbe02f](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/4bbe02f8394085afad96b4d0371d68c266d7d2d8))
+
 ## [1.30.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.29.0...v1.30.0) (2026-12-16)
 
 
