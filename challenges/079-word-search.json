@@ -1,0 +1,15 @@
+{
+  "id": "079-word-search",
+  "title": "Word Search",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-18",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/word-search/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-18",
+  "rust_signature": "pub fn exist(board: Vec<Vec<char>>, word: String) -> bool",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/079-word-search.json"
+  }
+}

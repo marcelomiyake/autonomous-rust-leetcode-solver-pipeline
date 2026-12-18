@@ -233,3 +233,6 @@ pub mod _077_combinations;
 
 #[path = "078_subsets.rs"]
 pub mod _078_subsets;
+
+#[path = "079_word_search.rs"]
+pub mod _079_word_search;
