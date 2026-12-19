@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.32.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.31.0...v1.32.0) (2026-12-19)
+
+
+### Features
+
+* add LeetCode 080-remove-duplicates-from-sorted-array-ii solution ([6b523b5](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/6b523b521782f13f4d0ac230c7fdcda8413c93cb))
+
 ## [1.31.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.30.0...v1.31.0) (2026-12-18)
 
 
