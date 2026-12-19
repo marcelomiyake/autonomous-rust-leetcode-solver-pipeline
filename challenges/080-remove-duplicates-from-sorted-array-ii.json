@@ -1,0 +1,15 @@
+{
+  "id": "080-remove-duplicates-from-sorted-array-ii",
+  "title": "Remove Duplicates from Sorted Array II",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-19",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-19",
+  "rust_signature": "pub fn remove_duplicates(nums: &mut Vec<i32>) -> i32",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/080-remove-duplicates-from-sorted-array-ii.json"
+  }
+}
