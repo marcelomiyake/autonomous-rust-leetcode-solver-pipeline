@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.33.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.32.0...v1.33.0) (2026-12-20)
+
+
+### Features
+
+* add LeetCode 081-search-in-rotated-sorted-array-ii solution ([a8707a0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/a8707a06ba397c5c5b79b055ab7514f04c0e72b3))
+
 ## [1.32.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.31.0...v1.32.0) (2026-12-19)
 
 
