@@ -239,3 +239,6 @@ pub mod _079_word_search;
 
 #[path = "080_remove_duplicates_from_sorted_array_ii.rs"]
 pub mod _080_remove_duplicates_from_sorted_array_ii;
+
+#[path = "081_search_in_rotated_sorted_array_ii.rs"]
+pub mod _081_search_in_rotated_sorted_array_ii;
