@@ -404,7 +404,12 @@
       "id": "081-search-in-rotated-sorted-array-ii",
       "published_at": "2026-12-20T04:19:07Z",
       "commit": "a8707a06ba397c5c5b79b055ab7514f04c0e72b3"
+    },
+    {
+      "id": "082-remove-duplicates-from-sorted-list-ii",
+      "published_at": "2026-12-21T04:22:35Z",
+      "commit": "84f823863ddfcc168c6b64e0ff11c7fe401c2046"
     }
   ],
-  "updated_at": "2026-12-20T04:19:07Z"
+  "updated_at": "2026-12-21T04:22:35Z"
 }
