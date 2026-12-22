@@ -245,3 +245,6 @@ pub mod _081_search_in_rotated_sorted_array_ii;
 
 #[path = "082_remove_duplicates_from_sorted_list_ii.rs"]
 pub mod _082_remove_duplicates_from_sorted_list_ii;
+
+#[path = "083_remove_duplicates_from_sorted_list.rs"]
+pub mod _083_remove_duplicates_from_sorted_list;

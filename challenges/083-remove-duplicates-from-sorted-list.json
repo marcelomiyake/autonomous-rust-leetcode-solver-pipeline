@@ -1,0 +1,15 @@
+{
+  "id": "083-remove-duplicates-from-sorted-list",
+  "title": "Remove Duplicates from Sorted List",
+  "leetcode_difficulty": "easy",
+  "challenge_date": "2026-12-22",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/remove-duplicates-from-sorted-list/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-22",
+  "rust_signature": "pub fn delete_duplicates(head: Option<Box<ListNode>>) -> Option<Box<ListNode>>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/083-remove-duplicates-from-sorted-list.json"
+  }
+}
