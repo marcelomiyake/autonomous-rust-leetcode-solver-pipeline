@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.35.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.34.0...v1.35.0) (2026-12-22)
+
+
+### Features
+
+* add LeetCode 083-remove-duplicates-from-sorted-list solution ([0657348](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/06573486b0a00f1b6ad5b12ab032f18284f9c025))
+
 ## [1.34.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.33.0...v1.34.0) (2026-12-21)
 
 
