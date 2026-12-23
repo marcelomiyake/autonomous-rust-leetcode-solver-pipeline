@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.36.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.35.0...v1.36.0) (2026-12-23)
+
+
+### Features
+
+* add LeetCode 084-largest-rectangle-in-histogram solution ([6ed0bde](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/6ed0bde96a8dee00c8d8a12ca2416dab57e36c6a))
+
 ## [1.35.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.34.0...v1.35.0) (2026-12-22)
 
 
