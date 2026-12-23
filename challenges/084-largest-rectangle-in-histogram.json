@@ -1,0 +1,15 @@
+{
+  "id": "084-largest-rectangle-in-histogram",
+  "title": "Largest Rectangle in Histogram",
+  "leetcode_difficulty": "hard",
+  "challenge_date": "2026-12-23",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/largest-rectangle-in-histogram/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-23",
+  "rust_signature": "pub fn largest_rectangle_area(heights: Vec<i32>) -> i32",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/084-largest-rectangle-in-histogram.json"
+  }
+}
