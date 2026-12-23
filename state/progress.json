@@ -414,7 +414,12 @@
       "id": "083-remove-duplicates-from-sorted-list",
       "published_at": "2026-12-22T04:22:58Z",
       "commit": "06573486b0a00f1b6ad5b12ab032f18284f9c025"
+    },
+    {
+      "id": "084-largest-rectangle-in-histogram",
+      "published_at": "2026-12-23T04:22:58Z",
+      "commit": "6ed0bde96a8dee00c8d8a12ca2416dab57e36c6a"
     }
   ],
-  "updated_at": "2026-12-22T04:22:58Z"
+  "updated_at": "2026-12-23T04:22:58Z"
 }
