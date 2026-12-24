@@ -251,3 +251,6 @@ pub mod _083_remove_duplicates_from_sorted_list;
 
 #[path = "084_largest_rectangle_in_histogram.rs"]
 pub mod _084_largest_rectangle_in_histogram;
+
+#[path = "085_maximal_rectangle.rs"]
+pub mod _085_maximal_rectangle;

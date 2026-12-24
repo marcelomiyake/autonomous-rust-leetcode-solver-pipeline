@@ -1,0 +1,15 @@
+{
+  "id": "085-maximal-rectangle",
+  "title": "Maximal Rectangle",
+  "leetcode_difficulty": "hard",
+  "challenge_date": "2026-12-24",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/maximal-rectangle/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-24",
+  "rust_signature": "pub fn maximal_rectangle(matrix: Vec<Vec<char>>) -> i32",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/085-maximal-rectangle.json"
+  }
+}
