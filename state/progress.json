@@ -419,7 +419,12 @@
       "id": "084-largest-rectangle-in-histogram",
       "published_at": "2026-12-23T04:22:58Z",
       "commit": "6ed0bde96a8dee00c8d8a12ca2416dab57e36c6a"
+    },
+    {
+      "id": "085-maximal-rectangle",
+      "published_at": "2026-12-24T04:34:32Z",
+      "commit": "eed7a8812894b22cab5c36c389f98e9b68486eb9"
     }
   ],
-  "updated_at": "2026-12-23T04:22:58Z"
+  "updated_at": "2026-12-24T04:34:32Z"
 }
