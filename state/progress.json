@@ -424,7 +424,12 @@
       "id": "085-maximal-rectangle",
       "published_at": "2026-12-24T04:34:32Z",
       "commit": "eed7a8812894b22cab5c36c389f98e9b68486eb9"
+    },
+    {
+      "id": "086-partition-list",
+      "published_at": "2026-12-25T04:22:22Z",
+      "commit": "8cc2cd09437bdc0ee403a3ea75dcf1e1c01ed620"
     }
   ],
-  "updated_at": "2026-12-24T04:34:32Z"
+  "updated_at": "2026-12-25T04:22:22Z"
 }
