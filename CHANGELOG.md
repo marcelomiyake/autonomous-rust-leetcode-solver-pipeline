@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.37.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.36.0...v1.37.0) (2026-12-25)
+
+
+### Features
+
+* add LeetCode 085-maximal-rectangle solution ([eed7a88](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/eed7a8812894b22cab5c36c389f98e9b68486eb9))
+* add LeetCode 086-partition-list solution ([8cc2cd0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/8cc2cd09437bdc0ee403a3ea75dcf1e1c01ed620))
+
 ## [1.36.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.35.0...v1.36.0) (2026-12-23)
 
 
