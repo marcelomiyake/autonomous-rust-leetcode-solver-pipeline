@@ -1,0 +1,15 @@
+{
+  "id": "086-partition-list",
+  "title": "Partition List",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-25",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/partition-list/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-25",
+  "rust_signature": "pub fn partition(head: Option<Box<ListNode>>, x: i32) -> Option<Box<ListNode>>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/086-partition-list.json"
+  }
+}

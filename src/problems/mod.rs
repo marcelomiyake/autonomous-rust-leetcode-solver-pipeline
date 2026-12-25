@@ -254,3 +254,6 @@ pub mod _084_largest_rectangle_in_histogram;
 
 #[path = "085_maximal_rectangle.rs"]
 pub mod _085_maximal_rectangle;
+
+#[path = "086_partition_list.rs"]
+pub mod _086_partition_list;
