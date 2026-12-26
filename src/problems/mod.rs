@@ -257,3 +257,6 @@ pub mod _085_maximal_rectangle;
 
 #[path = "086_partition_list.rs"]
 pub mod _086_partition_list;
+
+#[path = "087_scramble_string.rs"]
+pub mod _087_scramble_string;

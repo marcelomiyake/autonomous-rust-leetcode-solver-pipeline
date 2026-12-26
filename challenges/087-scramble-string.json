@@ -1,0 +1,15 @@
+{
+  "id": "087-scramble-string",
+  "title": "Scramble String",
+  "leetcode_difficulty": "hard",
+  "challenge_date": "2026-12-26",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/scramble-string/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-26",
+  "rust_signature": "pub fn is_scramble(s1: String, s2: String) -> bool",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/087-scramble-string.json"
+  }
+}
