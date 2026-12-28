@@ -1,0 +1,15 @@
+{
+  "id": "088-merge-sorted-array",
+  "title": "Merge Sorted Array",
+  "leetcode_difficulty": "easy",
+  "challenge_date": "2026-12-28",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/merge-sorted-array/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-28",
+  "rust_signature": "pub fn merge(nums1: &mut Vec<i32>, m: i32, nums2: &mut Vec<i32>, n: i32)",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/088-merge-sorted-array.json"
+  }
+}

@@ -260,3 +260,6 @@ pub mod _086_partition_list;
 
 #[path = "087_scramble_string.rs"]
 pub mod _087_scramble_string;
+
+#[path = "088_merge_sorted_array.rs"]
+pub mod _088_merge_sorted_array;
