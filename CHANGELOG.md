@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.38.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.37.0...v1.38.0) (2026-12-28)
+
+
+### Features
+
+* add LeetCode 087-scramble-string solution ([dc106db](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/dc106db77a82ff846641b0b01108d60730fbff2c))
+* add LeetCode 088-merge-sorted-array solution ([cb675ed](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/cb675ed940ceeccd104e6e71eb02e34a8377e163))
+
 ## [1.37.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.36.0...v1.37.0) (2026-12-25)
 
 
