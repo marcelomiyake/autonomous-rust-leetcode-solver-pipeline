@@ -434,7 +434,12 @@
       "id": "087-scramble-string",
       "published_at": "2026-12-26T04:31:44Z",
       "commit": "dc106db77a82ff846641b0b01108d60730fbff2c"
+    },
+    {
+      "id": "088-merge-sorted-array",
+      "published_at": "2026-12-28T04:40:17Z",
+      "commit": "cb675ed940ceeccd104e6e71eb02e34a8377e163"
     }
   ],
-  "updated_at": "2026-12-26T04:31:44Z"
+  "updated_at": "2026-12-28T04:40:17Z"
 }
