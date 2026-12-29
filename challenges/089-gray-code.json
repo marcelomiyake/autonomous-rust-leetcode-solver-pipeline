@@ -1,0 +1,15 @@
+{
+  "id": "089-gray-code",
+  "title": "Gray Code",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-29",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/gray-code/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-29",
+  "rust_signature": "pub fn gray_code(n: i32) -> Vec<i32>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/089-gray-code.json"
+  }
+}

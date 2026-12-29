@@ -1,0 +1,16 @@
+{
+  "description": "An n-bit gray code sequence is a sequence of 2n integers where:\n\n\tEvery integer is in the inclusive range [0, 2n - 1],\n\tThe first integer is 0,\n\tAn integer appears no more than once in the sequence,\n\tThe binary representation of every pair of adjacent integers differs by exactly one bit, and\n\tThe binary representation of the first and last integers differs by exactly one bit.\n\nGiven an integer n, return any valid n-bit gray code sequence.",
+  "constraints": [
+    "1 <= n <= 16"
+  ],
+  "examples": [
+    {
+      "input": "n = 2",
+      "output": "[0,1,3,2]"
+    },
+    {
+      "input": "n = 1",
+      "output": "[0,1]"
+    }
+  ]
+}

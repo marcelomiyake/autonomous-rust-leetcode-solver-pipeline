@@ -263,3 +263,6 @@ pub mod _087_scramble_string;
 
 #[path = "088_merge_sorted_array.rs"]
 pub mod _088_merge_sorted_array;
+
+#[path = "089_gray_code.rs"]
+pub mod _089_gray_code;
