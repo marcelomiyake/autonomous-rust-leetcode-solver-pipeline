@@ -1,0 +1,15 @@
+{
+  "id": "090-subsets-ii",
+  "title": "Subsets II",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2026-12-30",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/subsets-ii/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2026-12-30",
+  "rust_signature": "pub fn subsets_with_dup(nums: Vec<i32>) -> Vec<Vec<i32>>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/090-subsets-ii.json"
+  }
+}

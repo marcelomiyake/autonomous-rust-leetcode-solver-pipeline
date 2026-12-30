@@ -266,3 +266,6 @@ pub mod _088_merge_sorted_array;
 
 #[path = "089_gray_code.rs"]
 pub mod _089_gray_code;
+
+#[path = "090_subsets_ii.rs"]
+pub mod _090_subsets_ii;
