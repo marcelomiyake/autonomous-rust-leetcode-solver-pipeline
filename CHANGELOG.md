@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.39.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.38.0...v1.39.0) (2026-12-30)
+
+
+### Features
+
+* add LeetCode 089-gray-code solution ([b8f03d4](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/b8f03d4ebe829cbb944f4d9bd9e85069547c5282))
+* add LeetCode 090-subsets-ii solution ([780d0f7](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/780d0f76e506a663c6769d9ae204ee595d84d0c6))
+
 ## [1.38.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.37.0...v1.38.0) (2026-12-28)
 
 
