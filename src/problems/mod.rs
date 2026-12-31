@@ -269,3 +269,6 @@ pub mod _089_gray_code;
 
 #[path = "090_subsets_ii.rs"]
 pub mod _090_subsets_ii;
+
+#[path = "091_decode_ways.rs"]
+pub mod _091_decode_ways;
