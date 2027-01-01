@@ -275,3 +275,6 @@ pub mod _091_decode_ways;
 
 #[path = "092_reverse_linked_list_ii.rs"]
 pub mod _092_reverse_linked_list_ii;
+
+#[path = "093_restore_ip_addresses.rs"]
+pub mod _093_restore_ip_addresses;

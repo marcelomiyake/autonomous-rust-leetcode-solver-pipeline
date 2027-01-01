@@ -1,0 +1,15 @@
+{
+  "id": "093-restore-ip-addresses",
+  "title": "Restore IP Addresses",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2027-01-01",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/restore-ip-addresses/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2027-01-01",
+  "rust_signature": "pub fn restore_ip_addresses(s: String) -> Vec<String>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/093-restore-ip-addresses.json"
+  }
+}
