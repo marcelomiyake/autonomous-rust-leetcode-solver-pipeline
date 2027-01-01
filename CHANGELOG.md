@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.40.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.39.0...v1.40.0) (2027-01-01)
+
+
+### Features
+
+* add LeetCode 091-decode-ways solution ([5362e3a](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/5362e3ae5caee8f7667d1a70c5ed25f1ed18aab2))
+* add LeetCode 092-reverse-linked-list-ii solution ([1c40d49](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/1c40d499fec1ac86fdc39031ad9728b33154a0e7))
+
 ## [1.39.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.38.0...v1.39.0) (2026-12-30)
 
 
