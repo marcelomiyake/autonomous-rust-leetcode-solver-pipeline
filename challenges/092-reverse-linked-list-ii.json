@@ -1,0 +1,15 @@
+{
+  "id": "092-reverse-linked-list-ii",
+  "title": "Reverse Linked List II",
+  "leetcode_difficulty": "medium",
+  "challenge_date": "2027-01-01",
+  "source_type": "authorized-integration",
+  "source_url": "https://leetcode.com/problems/reverse-linked-list-ii/description/",
+  "rust_supported": true,
+  "rust_support_checked_at": "2027-01-01",
+  "rust_signature": "pub fn reverse_between(head: Option<Box<ListNode>>, left: i32, right: i32) -> Option<Box<ListNode>>",
+  "body_source": {
+    "type": "local-json",
+    "path": "challenges/bodies/092-reverse-linked-list-ii.json"
+  }
+}
