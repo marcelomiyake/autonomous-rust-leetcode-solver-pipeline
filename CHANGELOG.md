@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.41.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.40.0...v1.41.0) (2027-01-01)
+
+
+### Features
+
+* add LeetCode 093-restore-ip-addresses solution ([4ac0d24](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/commit/4ac0d2416f636179a3c6b7c0d26b0ee264363c23))
+
 ## [1.40.0](https://github.com/marcelomiyake/autonomous-rust-leetcode-solver-pipeline/compare/v1.39.0...v1.40.0) (2027-01-01)
 
 
